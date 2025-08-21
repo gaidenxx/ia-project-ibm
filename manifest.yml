@@ -1,0 +1,11 @@
+applications:
+- path: ./dist
+  buildpack: https://github.com/cloudfoundry/staticfile-buildpack.git
+  random-route: true
+  memory: 256M
+  instances: 1
+  name: amenoIa
+  host: amenoia
+  disk_quota: 256M
+  env:
+     FORCE_HTTPS: true
